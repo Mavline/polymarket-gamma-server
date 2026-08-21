@@ -1,0 +1,32 @@
+{
+  "name": "polymarket-gamma-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP Server for Polymarket Gamma Markets API - market discovery and analytics",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch",
+    "test": "node test/test-gamma.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.1",
+    "axios": "^1.7.7",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.0"
+  },
+  "keywords": [
+    "polymarket",
+    "gamma-api",
+    "prediction-markets",
+    "mcp-server",
+    "betting",
+    "analytics"
+  ],
+  "author": "",
+  "license": "MIT"
+}
